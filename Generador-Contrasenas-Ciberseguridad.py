@@ -2,7 +2,7 @@
 # PROYECTO: Generador Seguro de Contraseñas
 # MATERIA: Lógica de Programación
 # CARRERA: Ingeniería en Ciberseguridad
-# ESTUDIANTE: [Tu Nombre Aquí]
+# ESTUDIANTE: CORAL CHAVEZ CARLOS RAUL
 # =========================================================
 
 import string
