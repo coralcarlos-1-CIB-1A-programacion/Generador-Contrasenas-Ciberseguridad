@@ -1,6 +1,6 @@
 # Generador Seguro de Contraseñas 🔐
 
-**Estudiante:** Carlos Coral
+**Estudiante:** Coral Chavez Carlos Raul
 **Carrera:** Ingeniería en Ciberseguridad
 **Materia:** Lógica de Programación - UIDE
 **Actividad:** Aprendizaje Autónomo 2 (Paso 1 y Paso 2)
