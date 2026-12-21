@@ -1,8 +1,11 @@
 # =========================================================
-# PROYECTO: Generador Seguro de Contraseñas
+# PROYECTO INTEGRADOR: El impacto de las nuevas tecnologías en la sociedad
+# SUBPROYECTO: Generador Seguro de Contraseñas
 # MATERIA: Lógica de Programación
 # CARRERA: Ingeniería en Ciberseguridad
 # ESTUDIANTE: CORAL CHAVEZ CARLOS RAUL
+# DOCENTE: ESTEFANIA VANESSA HEREDIA JIMENEZ
+# FECHA: 20/12/2026
 # =========================================================
 
 import string
